@@ -1,0 +1,184 @@
+<html lang="hi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Tailwind Responsive App
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Roboto', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 text-gray-900">
+  <header class="bg-white shadow-md">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+    <div class="flex items-center space-x-3">
+     <img alt="लोगो, एक नीले रंग का वर्ग जिसमें सफेद अक्षर L" class="h-10 w-10" height="40" src="https://storage.googleapis.com/a1aa/image/d04f12a5-0949-417e-1a87-b9c4a76a38d9.jpg" width="40"/>
+     <h1 class="text-xl font-bold">
+      मेरा ऐप
+     </h1>
+    </div>
+    <nav class="hidden md:flex space-x-6 text-gray-700 font-medium">
+     <a class="hover:text-blue-600 transition" href="#">
+      होम
+     </a>
+     <a class="hover:text-blue-600 transition" href="#">
+      सेवाएँ
+     </a>
+     <a class="hover:text-blue-600 transition" href="#">
+      हमारे बारे में
+     </a>
+     <a class="hover:text-blue-600 transition" href="#">
+      संपर्क करें
+     </a>
+    </nav>
+    <div class="md:hidden">
+     <button class="text-gray-700 focus:outline-none" id="menu-btn">
+      <i class="fas fa-bars fa-lg">
+      </i>
+     </button>
+    </div>
+   </div>
+   <div class="md:hidden hidden px-4 pb-4 space-y-2 bg-white shadow-inner" id="mobile-menu">
+    <a class="block py-2 text-gray-700 font-medium hover:text-blue-600 transition" href="#">
+     होम
+    </a>
+    <a class="block py-2 text-gray-700 font-medium hover:text-blue-600 transition" href="#">
+     सेवाएँ
+    </a>
+    <a class="block py-2 text-gray-700 font-medium hover:text-blue-600 transition" href="#">
+     हमारे बारे में
+    </a>
+    <a class="block py-2 text-gray-700 font-medium hover:text-blue-600 transition" href="#">
+     संपर्क करें
+    </a>
+   </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+   <section class="text-center mb-12">
+    <h2 class="text-3xl font-extrabold mb-4">
+     हमारी सेवाएँ
+    </h2>
+    <p class="text-gray-600 max-w-2xl mx-auto">
+     हम आपके लिए बेहतरीन सेवाएँ प्रदान करते हैं जो आपके व्यवसाय को आगे बढ़ाने में मदद करेंगी।
+    </p>
+   </section>
+   <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+     <img alt="सेवा 1 का चित्र जिसमें एक व्यक्ति कंप्यूटर पर काम कर रहा है, ऑफिस का माहौल" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/e29de21b-907a-41b5-3d49-894707671da7.jpg" width="600"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold mb-2">
+       वेब विकास
+      </h3>
+      <p class="text-gray-700">
+       आधुनिक और उत्तरदायी वेबसाइटें बनाएं जो आपके ग्राहकों को आकर्षित करें।
+      </p>
+     </div>
+    </div>
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+     <img alt="सेवा 2 का चित्र जिसमें डिजिटल मार्केटिंग के आइकन और ग्राफ़िक्स दिख रहे हैं" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/95c54b91-0e2d-4f75-9545-7708ca46346b.jpg" width="600"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold mb-2">
+       डिजिटल मार्केटिंग
+      </h3>
+      <p class="text-gray-700">
+       सोशल मीडिया और ऑनलाइन विज्ञापन के माध्यम से अपने ब्रांड को बढ़ावा दें।
+      </p>
+     </div>
+    </div>
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+     <img alt="सेवा 3 का चित्र जिसमें एक टीम मीटिंग हो रही है, लोग चर्चा कर रहे हैं" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/013b665a-a437-41db-80e6-7580a751d884.jpg" width="600"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold mb-2">
+       परामर्श सेवा
+      </h3>
+      <p class="text-gray-700">
+       विशेषज्ञ सलाहकार आपकी व्यावसायिक चुनौतियों को हल करने में मदद करते हैं।
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="mb-16">
+    <h2 class="text-3xl font-extrabold mb-6 text-center">
+     ताज़ा समाचार
+    </h2>
+    <div class="space-y-6 max-w-4xl mx-auto">
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+      <img alt="समाचार 1 का चित्र जिसमें एक समाचार रिपोर्टर माइक्रोफोन के साथ खड़ा है" class="w-full sm:w-40 h-24 object-cover rounded" height="100" src="https://storage.googleapis.com/a1aa/image/9b3ac7c2-c1f7-4d0e-108e-1d06d5898110.jpg" width="150"/>
+      <div>
+       <h3 class="text-xl font-semibold mb-1">
+        नई वेबसाइट लॉन्च
+       </h3>
+       <p class="text-gray-700">
+        हमने अपनी नई वेबसाइट लॉन्च कर दी है जो उपयोगकर्ता के लिए और भी बेहतर अनुभव प्रदान करती है।
+       </p>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+      <img alt="समाचार 2 का चित्र जिसमें एक टीम मीटिंग हो रही है, लोग चर्चा कर रहे हैं" class="w-full sm:w-40 h-24 object-cover rounded" height="100" src="https://storage.googleapis.com/a1aa/image/d368723b-cc73-48eb-c927-5ff96eb8c6da.jpg" width="150"/>
+      <div>
+       <h3 class="text-xl font-semibold mb-1">
+        नया प्रोजेक्ट शुरू
+       </h3>
+       <p class="text-gray-700">
+        हमने एक नया प्रोजेक्ट शुरू किया है जो हमारे ग्राहकों के लिए नई संभावनाएं खोलेगा।
+       </p>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+      <img alt="समाचार 3 का चित्र जिसमें एक पुरस्कार समारोह हो रहा है, लोग पुरस्कार प्राप्त कर रहे हैं" class="w-full sm:w-40 h-24 object-cover rounded" height="100" src="https://storage.googleapis.com/a1aa/image/85a19ee5-f268-4b20-ba8a-2b634f4ef014.jpg" width="150"/>
+      <div>
+       <h3 class="text-xl font-semibold mb-1">
+        पुरस्कार विजेता
+       </h3>
+       <p class="text-gray-700">
+        हमें उद्योग में उत्कृष्टता के लिए एक प्रतिष्ठित पुरस्कार मिला है।
+       </p>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+      <img alt="समाचार 4 का चित्र जिसमें एक वेबिनार हो रहा है, लोग ऑनलाइन जुड़ रहे हैं" class="w-full sm:w-40 h-24 object-cover rounded" height="100" src="https://storage.googleapis.com/a1aa/image/f9d87db4-c9af-4788-3b20-13620e8dbdfa.jpg" width="150"/>
+      <div>
+       <h3 class="text-xl font-semibold mb-1">
+        आगामी वेबिनार
+       </h3>
+       <p class="text-gray-700">
+        हमारे विशेषज्ञ आगामी वेबिनार में नवीनतम तकनीकों पर चर्चा करेंगे।
+       </p>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md p-6 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+      <img alt="समाचार 5 का चित्र जिसमें एक टीम आउटिंग हो रही है, लोग खुश हैं" class="w-full sm:w-40 h-24 object-cover rounded" height="100" src="https://storage.googleapis.com/a1aa/image/3bb54c9d-872e-473c-65ea-b9ea875f7b62.jpg" width="150"/>
+      <div>
+       <h3 class="text-xl font-semibold mb-1">
+        टीम आउटिंग
+       </h3>
+       <p class="text-gray-700">
+        हमारी टीम ने हाल ही में एक सफल आउटिंग की, जिससे टीम भावना मजबूत हुई।
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-white border-t border-gray-200 py-6 mt-12">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-600">
+    © 2024 मेरा ऐप. सभी अधिकार सुरक्षित।
+   </div>
+  </footer>
+  <script>
+   const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+ </body>
+</html>
